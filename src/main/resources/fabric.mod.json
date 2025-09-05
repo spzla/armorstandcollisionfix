@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "armorstandcollisionfix",
+  "version": "${version}",
+  "name": "ArmorStandCollisionFix",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "LGPL-3.0",
+  "icon": "assets/armorstandcollisionfix/icon.png",
+  "environment": "client",
+  "mixins": [
+    {
+      "config": "armorstandcollisionfix.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": [
+      "1.21.7",
+      "1.21.8"
+    ]
+  }
+}
